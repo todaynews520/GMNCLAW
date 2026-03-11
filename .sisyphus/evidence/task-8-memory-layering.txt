@@ -1,0 +1,3 @@
+Task 8 evidence
+- P1/P2/P3/retention covered by `test/memory-pipeline.test.ts`
+- DB-backed memory integration file exists at `test/integration/memory/pipeline.test.ts`

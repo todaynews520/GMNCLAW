@@ -1,0 +1,3 @@
+Task 5 evidence
+- Codex supervisor behavior verified in `test/codex-supervisor.test.ts`
+- success, timeout, kill escalation, and concurrency cap are covered

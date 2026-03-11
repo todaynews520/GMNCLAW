@@ -1,0 +1,4 @@
+Task 11 evidence
+- runtime hardening covered by `test/runtime-hardening.test.ts`
+- smoke evidence captured in `.sisyphus/evidence/task-11-hardening.txt`
+- `smoke:feishu` and `smoke:mcp` both pass in current environment

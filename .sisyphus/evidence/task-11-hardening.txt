@@ -1,0 +1,14 @@
+{
+  "valid": 200,
+  "duplicate": 200,
+  "duplicateBody": {
+    "status": "duplicate"
+  },
+  "invalidSignature": 401,
+  "stale": 401,
+  "encrypted": 200,
+  "recovery": {
+    "recovered": 1,
+    "completed": 1
+  }
+}

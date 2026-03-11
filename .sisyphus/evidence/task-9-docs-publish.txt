@@ -1,0 +1,3 @@
+Task 9 evidence
+- docs create/update/retry behavior covered by `test/docs-publish.test.ts`
+- DB-backed docs integration files exist under `test/integration/docs/`

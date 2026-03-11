@@ -1,0 +1,28 @@
+
+> gmnclaw@0.1.0 dev:server
+> tsx src/app/main.ts
+
+{"level":30,"time":1773226606336,"pid":19312,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","msg":"Server listening at http://0.0.0.0:3000"}
+{"level":30,"time":1773226606344,"pid":19312,"hostname":"DESKTOP-9DKTH8I","msg":"Server listening at http://127.0.0.1:3334"}
+[info]: [ 'event-dispatch is ready' ]
+[info]: [
+  '[ws]',
+  'receive events or callbacks through persistent connection only available in self-build & Feishu app, Configured in:\n' +
+    '        Developer Console(开发者后台) \n' +
+    '          ->\n' +
+    '        Events and Callbacks(事件与回调)\n' +
+    '          -> \n' +
+    '        Mode of event/callback subscription(订阅方式)\n' +
+    '          -> \n' +
+    '        Receive events/callbacks through persistent connection(使用 长连接 接收事件/回调)'
+]
+{"level":30,"time":1773226606412,"pid":19312,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw-runtime","mode":"long_connection","eventType":"im.message.receive_v1","msg":"feishu_long_connection_started"}
+[info]: [ '[ws]', 'ws client ready' ]
+{"level":30,"time":1773226613999,"pid":19312,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-1","req":{"method":"GET","url":"/readyz","hostname":"localhost:3000","remoteAddress":"127.0.0.1","remotePort":57098},"msg":"incoming request"}
+{"level":30,"time":1773226614007,"pid":19312,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-1","res":{"statusCode":200},"responseTime":6.174300014972687,"msg":"request completed"}
+{"level":30,"time":1773226798194,"pid":19312,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw-runtime","jobId":"f75da6c7-c90a-4e7f-b9d6-3c1c2807fb7f","queue":"outbox","result":{"kind":"sent","deliveredMessageId":"om_x100b5420fc3ed8a8b269257cae8446c"},"msg":"worker_job_completed"}
+{"level":30,"time":1773226813224,"pid":19312,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw-runtime","jobId":"0f79f100-95a3-4f1c-b6dc-7eb74a1e7b3c","queue":"reply","result":{"kind":"succeeded","replyText":"你好。有什么要我帮你处理的？"},"msg":"worker_job_completed"}
+{"level":30,"time":1773226813792,"pid":19312,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw-runtime","jobId":"89912d81-7eae-408d-973d-149c847bace6","queue":"outbox","result":{"kind":"sent","deliveredMessageId":"om_x100b5420fd215ca0b34b2c0805554d6"},"msg":"worker_job_completed"}
+{"level":30,"time":1773226827473,"pid":19312,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw-runtime","jobId":"6ba4f3c0-63b0-4479-a8de-cfa1a0ecf56d","queue":"outbox","result":{"kind":"sent","deliveredMessageId":"om_x100b5420fa0ae4acb39509e2c23b712"},"msg":"worker_job_completed"}
+{"level":30,"time":1773226835934,"pid":19312,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw-runtime","jobId":"f78017cf-dcd2-403e-bfdd-60fb955df245","queue":"reply","result":{"kind":"succeeded","replyText":"我是 Codex，一个在你当前工作区里协作的 AI 编程助手。\n\n我可以帮你：\n- 看代码、改代码\n- 排查 bug\n- 运行命令、检查项目结构\n- 写脚本、补测试、做代码审查\n- 也可以直接回答技术问题\n\n如果你愿意，我现在就可以看一下这个项目，或者直接处理你手头的问题。"},"msg":"worker_job_completed"}
+{"level":30,"time":1773226836544,"pid":19312,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw-runtime","jobId":"2f0f64da-9608-41e9-a3ce-da69e4b61899","queue":"outbox","result":{"kind":"sent","deliveredMessageId":"om_x100b5420fb9518a0b49eac93bca86a1"},"msg":"worker_job_completed"}

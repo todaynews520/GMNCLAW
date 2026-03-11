@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-03-10T13:38:16.620Z",
+  "tests": {
+    "clientInitialization": {
+      "status": "passed"
+    },
+    "webhookHandlerCreation": {
+      "status": "passed"
+    },
+    "challengeResponse": {
+      "status": "passed",
+      "statusCode": 200,
+      "body": {
+        "challenge": "test-challenge-123"
+      }
+    },
+    "messageEvent": {
+      "status": "passed",
+      "statusCode": 200,
+      "body": {
+        "status": "accepted"
+      }
+    },
+    "groupMessageIgnored": {
+      "status": "passed",
+      "statusCode": 200,
+      "body": {
+        "status": "ignored"
+      }
+    },
+    "tokenConfiguration": {
+      "status": "passed"
+    }
+  },
+  "config": {
+    "appId": "cli_a924...",
+    "hasEncryptKey": false,
+    "docsParentToken": "Q4bAfmo7..."
+  }
+}

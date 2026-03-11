@@ -1,0 +1,5 @@
+Task 2 evidence
+- Drizzle schema and migration files exist under `src/db/` and `drizzle/`
+- `npm run db:generate` passed during implementation
+- schema semantics covered by `test/integration/schema.semantics.test.ts`
+- live DB execution remains blocked locally by missing Postgres service on `127.0.0.1:5432`

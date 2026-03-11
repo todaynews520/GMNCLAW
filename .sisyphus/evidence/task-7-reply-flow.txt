@@ -1,0 +1,3 @@
+Task 7 evidence
+- reply orchestration covered by `test/reply-flow.test.ts`
+- DB-backed reply integration file exists at `test/integration/reply/flow.test.ts`

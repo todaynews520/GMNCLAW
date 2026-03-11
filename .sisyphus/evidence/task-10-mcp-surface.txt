@@ -1,0 +1,23 @@
+{
+  "queuedMessages": [
+    {
+      "openId": "ou_123",
+      "text": "hello from smoke"
+    }
+  ],
+  "toolContent": [
+    {
+      "type": "text",
+      "text": "{\"messageId\":\"msg-1\",\"idempotencyKey\":\"idempotency-1\"}"
+    }
+  ],
+  "factSearch": [
+    {
+      "type": "text",
+      "text": "[{\"conversationId\":\"chat-1\",\"factKey\":\"drink_preference\",\"factValue\":\"match:tea\"}]"
+    }
+  ],
+  "snapshot": "{\"conversationId\":\"chat-1\",\"currentProfile\":\"current-profile\",\"facts\":[{\"factKey\":\"drink_preference\",\"factValue\":\"tea\"}],\"recentTurns\":[{\"role\":\"user\",\"content\":\"你好\"}]}",
+  "summary": "{\"conversationId\":\"chat-1\",\"summaryDate\":\"2026-03-09\",\"summaryText\":\"daily-summary\"}",
+  "unauthorizedStatus": 401
+}

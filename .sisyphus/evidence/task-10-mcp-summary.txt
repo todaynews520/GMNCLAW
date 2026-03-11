@@ -1,0 +1,3 @@
+Task 10 evidence
+- authenticated MCP tool/resource flow verified by `test/mcp-surface.test.ts`
+- smoke evidence captured in `.sisyphus/evidence/task-10-mcp-surface.txt`

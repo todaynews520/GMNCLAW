@@ -1,0 +1,25 @@
+
+> gmnclaw@0.1.0 dev:server
+> tsx src/app/main.ts
+
+{"level":30,"time":1773153436575,"pid":10308,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","msg":"Server listening at http://0.0.0.0:3000"}
+{"level":30,"time":1773153436582,"pid":10308,"hostname":"DESKTOP-9DKTH8I","msg":"Server listening at http://127.0.0.1:3333"}
+[info]: [ 'event-dispatch is ready' ]
+[info]: [
+  '[ws]',
+  'receive events or callbacks through persistent connection only available in self-build & Feishu app, Configured in:\n' +
+    '        Developer Console(开发者后台) \n' +
+    '          ->\n' +
+    '        Events and Callbacks(事件与回调)\n' +
+    '          -> \n' +
+    '        Mode of event/callback subscription(订阅方式)\n' +
+    '          -> \n' +
+    '        Receive events/callbacks through persistent connection(使用 长连接 接收事件/回调)'
+]
+{"level":30,"time":1773153436678,"pid":10308,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw-runtime","mode":"long_connection","eventType":"im.message.receive_v1","msg":"feishu_long_connection_started"}
+[info]: [ '[ws]', 'ws client ready' ]
+{"level":30,"time":1773153444146,"pid":10308,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-1","req":{"method":"GET","url":"/readyz","hostname":"127.0.0.1:3000","remoteAddress":"127.0.0.1","remotePort":63535},"msg":"incoming request"}
+{"level":30,"time":1773153444152,"pid":10308,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-1","res":{"statusCode":200},"responseTime":4.997700035572052,"msg":"request completed"}
+{"level":30,"time":1773153539821,"pid":10308,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw-runtime","jobId":"f5bc7bcf-5b9d-4527-a830-c772964794fe","queue":"outbox","result":{"kind":"sent","deliveredMessageId":"om_x100b54369ef114a0b2bae242047f677"},"msg":"worker_job_completed"}
+{"level":50,"time":1773153540287,"pid":10308,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw-runtime","jobId":"ec34bcd2-8032-444a-b24d-736efa3045b3","queue":"reply","error":"failed","msg":"worker_job_failed"}
+{"level":30,"time":1773153540838,"pid":10308,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw-runtime","jobId":"b53ed5c6-77f1-4380-be55-f6c2dfe75a20","queue":"outbox","result":{"kind":"sent","deliveredMessageId":"om_x100b54369e80acacb273a494bb6eb5e"},"msg":"worker_job_completed"}

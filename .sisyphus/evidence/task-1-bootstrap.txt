@@ -1,0 +1,6 @@
+Task 1 evidence
+- `npm run lint` passed
+- `npm run typecheck` passed
+- `npm run test` passed
+- `npm run build` passed
+- bootstrap config contract validated via `test/bootstrap.test.ts`

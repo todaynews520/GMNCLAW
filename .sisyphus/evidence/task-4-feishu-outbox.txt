@@ -1,0 +1,3 @@
+Task 4 evidence
+- token cache, retry logic, and outbox processing verified in `test/feishu-outbox.test.ts`
+- regression suite currently passes: `npm run test`

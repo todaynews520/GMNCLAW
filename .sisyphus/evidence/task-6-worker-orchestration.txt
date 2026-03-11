@@ -1,0 +1,3 @@
+Task 6 evidence
+- worker ordering, serialization, retry, and stale recovery covered in `test/jobs-worker.test.ts`
+- DB-backed worker integration files exist under `test/integration/jobs/`

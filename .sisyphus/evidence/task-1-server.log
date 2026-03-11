@@ -1,0 +1,31 @@
+
+> gmnclaw@0.1.0 dev:server
+> tsx src/app/main.ts
+
+{"level":30,"time":1773072594133,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","msg":"Server listening at http://0.0.0.0:3000"}
+{"level":30,"time":1773072597030,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-1","req":{"method":"GET","url":"/healthz","hostname":"127.0.0.1:3000","remoteAddress":"127.0.0.1","remotePort":63688},"msg":"incoming request"}
+{"level":30,"time":1773072597040,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-1","res":{"statusCode":200},"responseTime":9.568899989128113,"msg":"request completed"}
+{"level":30,"time":1773096733941,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-2","req":{"method":"GET","url":"/healthz","hostname":"127.0.0.1:3000","remoteAddress":"127.0.0.1","remotePort":51891},"msg":"incoming request"}
+{"level":30,"time":1773096733943,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-2","res":{"statusCode":200},"responseTime":1.3370000123977661,"msg":"request completed"}
+{"level":30,"time":1773096818303,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-3","req":{"method":"GET","url":"/healthz","hostname":"127.0.0.1:3000","remoteAddress":"127.0.0.1","remotePort":51956},"msg":"incoming request"}
+{"level":30,"time":1773096818304,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-3","res":{"statusCode":200},"responseTime":0.6402999758720398,"msg":"request completed"}
+{"level":30,"time":1773135965641,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-4","req":{"method":"GET","url":"/healthz","hostname":"localhost:3000","remoteAddress":"127.0.0.1","remotePort":53085},"msg":"incoming request"}
+{"level":30,"time":1773135965646,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-4","res":{"statusCode":200},"responseTime":2.9581000208854675,"msg":"request completed"}
+{"level":30,"time":1773136087437,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-5","req":{"method":"GET","url":"/healthz","hostname":"localhost:3000","remoteAddress":"127.0.0.1","remotePort":53137},"msg":"incoming request"}
+{"level":30,"time":1773136087440,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-5","res":{"statusCode":200},"responseTime":1.630799949169159,"msg":"request completed"}
+{"level":30,"time":1773136098236,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-6","req":{"method":"GET","url":"/healthz","hostname":"localhost:3000","remoteAddress":"127.0.0.1","remotePort":53145},"msg":"incoming request"}
+{"level":30,"time":1773136098237,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-6","res":{"statusCode":200},"responseTime":1.0916999578475952,"msg":"request completed"}
+{"level":30,"time":1773136098540,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-7","req":{"method":"GET","url":"/readyz","hostname":"localhost:3000","remoteAddress":"127.0.0.1","remotePort":53147},"msg":"incoming request"}
+{"level":30,"time":1773136098542,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-7","msg":"Route GET:/readyz not found"}
+{"level":30,"time":1773136098543,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-7","res":{"statusCode":404},"responseTime":3.125699996948242,"msg":"request completed"}
+{"level":30,"time":1773136106801,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-8","req":{"method":"POST","url":"/feishu/events","hostname":"localhost:3000","remoteAddress":"127.0.0.1","remotePort":53151},"msg":"incoming request"}
+{"level":30,"time":1773136106816,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-8","msg":"Route POST:/feishu/events not found"}
+{"level":30,"time":1773136106818,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-8","res":{"statusCode":404},"responseTime":16.128600001335144,"msg":"request completed"}
+{"level":30,"time":1773136130963,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-9","req":{"method":"POST","url":"/feishu/events","hostname":"localhost:3000","remoteAddress":"127.0.0.1","remotePort":53164},"msg":"incoming request"}
+{"level":30,"time":1773136130968,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-9","msg":"Route POST:/feishu/events not found"}
+{"level":30,"time":1773136130970,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-9","res":{"statusCode":404},"responseTime":5.757799983024597,"msg":"request completed"}
+{"level":30,"time":1773136180183,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-a","req":{"method":"GET","url":"/healthz","hostname":"localhost:3000","remoteAddress":"127.0.0.1","remotePort":53200},"msg":"incoming request"}
+{"level":30,"time":1773136180184,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-a","res":{"statusCode":200},"responseTime":0.7888000011444092,"msg":"request completed"}
+{"level":30,"time":1773136196436,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-b","req":{"method":"POST","url":"/feishu/events","hostname":"localhost:3000","remoteAddress":"127.0.0.1","remotePort":53213},"msg":"incoming request"}
+{"level":30,"time":1773136196437,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-b","msg":"Route POST:/feishu/events not found"}
+{"level":30,"time":1773136196438,"pid":12944,"hostname":"DESKTOP-9DKTH8I","name":"gmnclaw","reqId":"req-b","res":{"statusCode":404},"responseTime":1.4453999996185303,"msg":"request completed"}
